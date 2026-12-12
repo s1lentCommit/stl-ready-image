@@ -17,6 +17,14 @@ The main function of this script is the creation of highly detailed and accurate
 Usage
 =====
 
+[![Try STL Ready Image on Socialistic](https://socialistic.ai/api/embed/stl-ready-image-b3f69a?lang=en)](https://socialistic.ai/en/skill/stl-ready-image-b3f69a?utm_source=github&utm_medium=readme&utm_campaign=20261204-3d-modeling-social-skills&utm_content=badge)
+
+### Run online (no install)
+
+[Convert an image to a side-lit STL online](https://socialistic.ai/en/skill/stl-ready-image-b3f69a?utm_source=github&utm_medium=readme&utm_campaign=20261204-3d-modeling-social-skills&utm_content=hyperlink) — upload an image, enter the target width/height in mm and layer height, and download the generated `.stl` file directly in your browser.
+
+### Or run locally
+
 Download the **stl-ready-image.exe** in the latest release from **releases** or just click [here](https://github.com/s1lentcommit/stl-ready-image/releases/)
 
 ![Usage](media/Usage.png)
